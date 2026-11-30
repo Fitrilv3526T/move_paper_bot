@@ -7,3 +7,6 @@
 {"t":1795971600000,"s":"WLFIUSDT","pa":0.8234,"dl":null,"r1":-0.0182,"why":"no lean (signals conflict)"}
 {"t":1795971600000,"s":"PORTALUSDT","pa":0.7238,"dl":null,"r1":-0.0252,"why":"no lean (signals conflict)"}
 
+{"t":1795993200000,"s":"WLFIUSDT","pa":0.824,"dl":0.4453,"r1":-0.0435,"why":"lean below 10pts"}
+{"t":1795993200000,"s":"PORTALUSDT","pa":0.6323,"dl":0.4181,"r1":0.0036,"why":"lean below 10pts"}
+
