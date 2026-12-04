@@ -3,3 +3,14 @@
 {"t":1796364000000,"s":"STRKUSDT","pa":0.5962,"dl":0.3453,"r1":-0.0019,"why":"counter filter: last candle moved WITH the lean (need it against)"}
 {"t":1796364000000,"s":"ASTERUSDT","pa":0.5892,"dl":null,"r1":0.0018,"why":"no lean (signals conflict)"}
 
+{"t":1796396400000,"s":"BTCUSDT","pa":0.8212,"dl":null,"r1":-0.0067,"why":"no lean (signals conflict)"}
+{"t":1796396400000,"s":"ALGOUSDT","pa":0.7914,"dl":null,"r1":-0.0373,"why":"no lean (signals conflict)"}
+{"t":1796396400000,"s":"BNBUSDT","pa":0.6336,"dl":null,"r1":-0.0108,"why":"no lean (signals conflict)"}
+{"t":1796396400000,"s":"TRXUSDT","pa":0.6257,"dl":0.5543,"r1":-0.0081,"why":"lean below 10pts"}
+{"t":1796396400000,"s":"SOLUSDT","pa":0.6084,"dl":null,"r1":-0.0086,"why":"no lean (signals conflict)"}
+{"t":1796396400000,"s":"XRPUSDT","pa":0.5888,"dl":0.4491,"r1":-0.0161,"why":"lean below 10pts"}
+{"t":1796396400000,"s":"STRKUSDT","pa":0.5884,"dl":0.3551,"r1":-0.0292,"why":"counter filter: last candle moved WITH the lean (need it against)"}
+{"t":1796396400000,"s":"ETHUSDT","pa":0.5829,"dl":null,"r1":-0.0062,"why":"no lean (signals conflict)"}
+{"t":1796396400000,"s":"DOGEUSDT","pa":0.5681,"dl":null,"r1":-0.0169,"why":"no lean (signals conflict)"}
+{"t":1796396400000,"s":"SUIUSDT","pa":0.5345,"dl":0.4359,"r1":-0.0191,"why":"lean below 10pts"}
+
