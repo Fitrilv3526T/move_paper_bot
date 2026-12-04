@@ -1,0 +1,5 @@
+{"t":1796364000000,"s":"BTCUSDT","pa":0.7876,"dl":null,"r1":-0.0009,"why":"no lean (signals conflict)"}
+{"t":1796364000000,"s":"BNBUSDT","pa":0.6356,"dl":null,"r1":0.0061,"why":"no lean (signals conflict)"}
+{"t":1796364000000,"s":"STRKUSDT","pa":0.5962,"dl":0.3453,"r1":-0.0019,"why":"counter filter: last candle moved WITH the lean (need it against)"}
+{"t":1796364000000,"s":"ASTERUSDT","pa":0.5892,"dl":null,"r1":0.0018,"why":"no lean (signals conflict)"}
+
