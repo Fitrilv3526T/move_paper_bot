@@ -25,3 +25,8 @@
 {"t":1796547600000,"s":"BCHUSDT","pa":0.5454,"dl":0.5629,"r1":0.0113,"why":"lean below 10pts"}
 {"t":1796547600000,"s":"ETHUSDT","pa":0.5308,"dl":0.5943,"r1":0.0076,"why":"lean below 10pts"}
 
+{"t":1796576400000,"s":"ALGOUSDT","pa":0.7659,"dl":null,"r1":0.0114,"why":"no lean (signals conflict)"}
+{"t":1796576400000,"s":"BNBUSDT","pa":0.6991,"dl":0.5616,"r1":-0.0039,"why":"lean below 10pts"}
+{"t":1796576400000,"s":"XPLUSDT","pa":0.6864,"dl":null,"r1":-0.0297,"why":"no lean (signals conflict)"}
+{"t":1796576400000,"s":"BTCUSDT","pa":0.6613,"dl":0.5917,"r1":-0.005,"why":"lean below 10pts"}
+
