@@ -1,0 +1,20 @@
+{"t":1796518800000,"s":"HBARUSDT","pa":0.8663,"dl":null,"r1":-0.0335,"why":"no lean (signals conflict)"}
+{"t":1796518800000,"s":"BTCUSDT","pa":0.8425,"dl":0.5575,"r1":0.0095,"why":"lean below 10pts"}
+{"t":1796518800000,"s":"XPLUSDT","pa":0.7663,"dl":0.4494,"r1":0.005,"why":"lean below 10pts"}
+{"t":1796518800000,"s":"ETHUSDT","pa":0.7549,"dl":null,"r1":0.0142,"why":"no lean (signals conflict)"}
+{"t":1796518800000,"s":"ALGOUSDT","pa":0.7495,"dl":0.5571,"r1":-0.0472,"why":"lean below 10pts"}
+{"t":1796518800000,"s":"BNBUSDT","pa":0.7405,"dl":0.552,"r1":0.0181,"why":"lean below 10pts"}
+{"t":1796518800000,"s":"XLMUSDT","pa":0.6928,"dl":null,"r1":-0.0172,"why":"no lean (signals conflict)"}
+{"t":1796518800000,"s":"DOGEUSDT","pa":0.6813,"dl":null,"r1":0.0128,"why":"no lean (signals conflict)"}
+{"t":1796518800000,"s":"XRPUSDT","pa":0.6735,"dl":null,"r1":0.0124,"why":"no lean (signals conflict)"}
+{"t":1796518800000,"s":"SOLUSDT","pa":0.6485,"dl":0.5598,"r1":0.0274,"why":"lean below 10pts"}
+{"t":1796518800000,"s":"LTCUSDT","pa":0.6259,"dl":null,"r1":0.0109,"why":"no lean (signals conflict)"}
+{"t":1796518800000,"s":"GRAMUSDT","pa":0.6165,"dl":0.5583,"r1":0.0013,"why":"lean below 10pts"}
+{"t":1796518800000,"s":"SUIUSDT","pa":0.6141,"dl":null,"r1":0.0058,"why":"no lean (signals conflict)"}
+{"t":1796518800000,"s":"ADAUSDT","pa":0.6032,"dl":null,"r1":-0.0033,"why":"no lean (signals conflict)"}
+{"t":1796518800000,"s":"TRXUSDT","pa":0.5833,"dl":null,"r1":0.0027,"why":"no lean (signals conflict)"}
+{"t":1796518800000,"s":"TAOUSDT","pa":0.5818,"dl":null,"r1":0.011,"why":"no lean (signals conflict)"}
+{"t":1796518800000,"s":"ZECUSDT","pa":0.55,"dl":null,"r1":0.0014,"why":"no lean (signals conflict)"}
+{"t":1796518800000,"s":"LINKUSDT","pa":0.5499,"dl":null,"r1":0.0116,"why":"no lean (signals conflict)"}
+{"t":1796518800000,"s":"MSTRBUSDT","pa":0.534,"dl":null,"r1":0.0126,"why":"no lean (signals conflict)"}
+
