@@ -1,0 +1,4 @@
+{"t":1796630400000,"s":"STRKUSDT","pa":0.8036,"dl":0.3935,"r1":-0.0685,"why":"counter filter: last candle moved WITH the lean (need it against)"}
+{"t":1796630400000,"s":"BTCUSDT","pa":0.6099,"dl":0.5978,"r1":0.0146,"why":"lean below 10pts"}
+{"t":1796630400000,"s":"BNBUSDT","pa":0.5503,"dl":0.5974,"r1":0.01,"why":"lean below 10pts"}
+
