@@ -2,3 +2,5 @@
 {"t":1796630400000,"s":"BTCUSDT","pa":0.6099,"dl":0.5978,"r1":0.0146,"why":"lean below 10pts"}
 {"t":1796630400000,"s":"BNBUSDT","pa":0.5503,"dl":0.5974,"r1":0.01,"why":"lean below 10pts"}
 
+{"t":1796677200000,"s":"CKBUSDT","pa":0.6987,"dl":null,"r1":-0.0092,"why":"no lean (signals conflict)"}
+
