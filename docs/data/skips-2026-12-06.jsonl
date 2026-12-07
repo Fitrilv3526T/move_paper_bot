@@ -30,3 +30,5 @@
 {"t":1796576400000,"s":"XPLUSDT","pa":0.6864,"dl":null,"r1":-0.0297,"why":"no lean (signals conflict)"}
 {"t":1796576400000,"s":"BTCUSDT","pa":0.6613,"dl":0.5917,"r1":-0.005,"why":"lean below 10pts"}
 
+{"t":1796598000000,"s":"STRKUSDT","pa":0.6729,"dl":0.3544,"r1":-0.0267,"why":"counter filter: last candle moved WITH the lean (need it against)"}
+
