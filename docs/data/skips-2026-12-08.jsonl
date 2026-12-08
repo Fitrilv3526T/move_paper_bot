@@ -2,3 +2,5 @@
 {"t":1796709600000,"s":"ALGOUSDT","pa":0.6065,"dl":0.3695,"r1":-0.0249,"why":"counter filter: last candle moved WITH the lean (need it against)"}
 {"t":1796709600000,"s":"STRKUSDT","pa":0.6062,"dl":0.4086,"r1":-0.0247,"why":"lean below 10pts"}
 
+{"t":1796752800000,"s":"PORTALUSDT","pa":0.8444,"dl":0.428,"r1":-0.022,"why":"lean below 10pts"}
+
