@@ -1,0 +1,5 @@
+{"t":1796997600000,"s":"EDENUSDT","pa":0.8671,"dl":0.5985,"r1":0.0014,"why":"lean below 10pts"}
+{"t":1796997600000,"s":"SHELLUSDT","pa":0.6917,"dl":null,"r1":0.0279,"why":"no lean (signals conflict)"}
+{"t":1796997600000,"s":"GOOGLBUSDT","pa":0.6387,"dl":0.3893,"r1":-0.0143,"why":"counter filter: last candle moved WITH the lean (need it against)"}
+{"t":1796997600000,"s":"SPCXBUSDT","pa":0.604,"dl":null,"r1":-0.0053,"why":"no lean (signals conflict)"}
+
