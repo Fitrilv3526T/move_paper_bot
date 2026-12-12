@@ -2,3 +2,6 @@
 {"t":1797055200000,"s":"ATUSDT","pa":0.8595,"dl":0.5724,"r1":0.0161,"why":"lean below 10pts"}
 {"t":1797055200000,"s":"BARDUSDT","pa":0.6992,"dl":0.6,"r1":0.0188,"why":"lean below 10pts"}
 
+{"t":1797112800000,"s":"ATUSDT","pa":0.647,"dl":null,"r1":0.004,"why":"no lean (signals conflict)"}
+{"t":1797112800000,"s":"EDENUSDT","pa":0.5709,"dl":null,"r1":0.0071,"why":"no lean (signals conflict)"}
+
