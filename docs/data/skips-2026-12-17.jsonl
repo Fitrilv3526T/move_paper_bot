@@ -1,2 +1,4 @@
 {"t":1797472800000,"s":"EDENUSDT","pa":0.6628,"dl":null,"r1":0.0414,"why":"no lean (signals conflict)"}
 
+{"t":1797498000000,"s":"INITUSDT","pa":0.6559,"dl":0.4242,"r1":-0.0082,"why":"lean below 10pts"}
+
