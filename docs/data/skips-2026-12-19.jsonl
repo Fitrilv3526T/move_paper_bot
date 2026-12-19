@@ -1,3 +1,6 @@
 {"t":1797663600000,"s":"MMTUSDT","pa":0.6033,"dl":null,"r1":0.0341,"why":"no lean (signals conflict)"}
 {"t":1797663600000,"s":"EDENUSDT","pa":0.5682,"dl":0.3503,"r1":-0.0121,"why":"counter filter: last candle moved WITH the lean (need it against)"}
 
+{"t":1797685200000,"s":"MMTUSDT","pa":0.8475,"dl":null,"r1":-0.0562,"why":"no lean (signals conflict)"}
+{"t":1797685200000,"s":"FFUSDT","pa":0.5576,"dl":null,"r1":0.0167,"why":"no lean (signals conflict)"}
+
