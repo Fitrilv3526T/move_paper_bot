@@ -10,3 +10,6 @@
 {"t":1797710400000,"s":"MMTUSDT","pa":0.6392,"dl":0.599,"r1":0.0101,"why":"lean below 10pts"}
 {"t":1797710400000,"s":"INITUSDT","pa":0.622,"dl":0.4175,"r1":0.0519,"why":"lean below 10pts"}
 
+{"t":1797721200000,"s":"INITUSDT","pa":0.6675,"dl":0.3956,"r1":-0.0327,"why":"counter filter: last candle moved WITH the lean (need it against)"}
+{"t":1797721200000,"s":"MMTUSDT","pa":0.6015,"dl":0.5544,"r1":-0.0024,"why":"lean below 10pts"}
+
