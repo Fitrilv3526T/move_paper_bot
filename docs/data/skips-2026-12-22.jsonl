@@ -8,3 +8,7 @@
 {"t":1797958800000,"s":"MEMEUSDT","pa":0.6777,"dl":0.5571,"r1":-0.011,"why":"lean below 10pts"}
 {"t":1797958800000,"s":"ONDOUSDT","pa":0.5923,"dl":null,"r1":0.0115,"why":"no lean (signals conflict)"}
 
+{"t":1797973200000,"s":"HOMEUSDT","pa":0.9538,"dl":null,"r1":-0.0616,"why":"no lean (signals conflict)"}
+{"t":1797973200000,"s":"ONDOUSDT","pa":0.5601,"dl":0.5508,"r1":-0.0063,"why":"lean below 10pts"}
+{"t":1797973200000,"s":"ADAUSDT","pa":0.5582,"dl":0.5913,"r1":0.0291,"why":"lean below 10pts"}
+
