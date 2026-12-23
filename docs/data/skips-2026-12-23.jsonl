@@ -4,3 +4,5 @@
 
 {"t":1798038000000,"s":"HOMEUSDT","pa":0.8823,"dl":null,"r1":0.0511,"why":"no lean (signals conflict)"}
 
+{"t":1798056000000,"s":"HOMEUSDT","pa":0.7806,"dl":0.5575,"r1":0.0135,"why":"lean below 10pts"}
+
