@@ -6,3 +6,6 @@
 {"t":1798646400000,"s":"TAOUSDT","pa":0.699,"dl":null,"r1":-0.014,"why":"no lean (signals conflict)"}
 {"t":1798646400000,"s":"DASHUSDT","pa":0.6192,"dl":null,"r1":-0.0161,"why":"no lean (signals conflict)"}
 
+{"t":1798664400000,"s":"HOMEUSDT","pa":0.6478,"dl":null,"r1":-0.0406,"why":"no lean (signals conflict)"}
+{"t":1798664400000,"s":"TAOUSDT","pa":0.6107,"dl":0.4414,"r1":-0.0039,"why":"lean below 10pts"}
+
