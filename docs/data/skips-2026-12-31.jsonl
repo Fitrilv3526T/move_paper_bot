@@ -1,3 +1,5 @@
 {"t":1798682400000,"s":"HOMEUSDT","pa":0.5583,"dl":null,"r1":-0.016,"why":"no lean (signals conflict)"}
 {"t":1798682400000,"s":"DASHUSDT","pa":0.5464,"dl":0.5661,"r1":0.0126,"why":"lean below 10pts"}
 
+{"t":1798707600000,"s":"HOMEUSDT","pa":0.613,"dl":null,"r1":0,"why":"no lean (signals conflict)"}
+
