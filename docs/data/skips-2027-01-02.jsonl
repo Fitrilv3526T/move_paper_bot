@@ -3,3 +3,7 @@
 {"t":1798894800000,"s":"BANANAUSDT","pa":0.7736,"dl":null,"r1":0.0414,"why":"no lean (signals conflict)"}
 {"t":1798894800000,"s":"HOMEUSDT","pa":0.544,"dl":0.4446,"r1":0.0146,"why":"lean below 10pts"}
 
+{"t":1798912800000,"s":"BANANAUSDT","pa":0.8276,"dl":null,"r1":0.0077,"why":"no lean (signals conflict)"}
+{"t":1798912800000,"s":"DASHUSDT","pa":0.7794,"dl":null,"r1":-0.0349,"why":"no lean (signals conflict)"}
+{"t":1798912800000,"s":"HOMEUSDT","pa":0.6107,"dl":0.4493,"r1":-0.0138,"why":"lean below 10pts"}
+
