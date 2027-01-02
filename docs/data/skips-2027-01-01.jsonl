@@ -6,3 +6,6 @@
 {"t":1798826400000,"s":"BANANAUSDT","pa":0.8606,"dl":null,"r1":0.0365,"why":"no lean (signals conflict)"}
 {"t":1798826400000,"s":"HOMEUSDT","pa":0.7078,"dl":0.4362,"r1":0.011,"why":"lean below 10pts"}
 
+{"t":1798844400000,"s":"BANANAUSDT","pa":0.8654,"dl":null,"r1":-0.0156,"why":"no lean (signals conflict)"}
+{"t":1798844400000,"s":"HOMEUSDT","pa":0.5885,"dl":0.4072,"r1":0.0067,"why":"lean below 10pts"}
+
